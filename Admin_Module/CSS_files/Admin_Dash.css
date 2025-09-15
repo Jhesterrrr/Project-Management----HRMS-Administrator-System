@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+.dash-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    background: #111827;
+    color: #fff;
+    position: sticky;
+    top: 0;
+}
+
+.brand {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.dash-nav a {
+    color: #d1d5db;
+    text-decoration: none;
+    margin-left: 14px;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.dash-nav a:hover {
+    background: #1f2937;
+    color: #fff;
+}
+
+.logout-btn {
+    background: #ef4444;
+    color: #fff !important;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+}
+
+.dash-main {
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.welcome-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 18px 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    margin-bottom: 18px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.dash-footer {
+    text-align: center;
+    color: #6b7280;
+    padding: 24px 0 40px;
+}
+
+
